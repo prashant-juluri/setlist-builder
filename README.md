@@ -40,7 +40,9 @@ claude plugin install setlist-builder@setlist-builder
 1. **Connect the Spotify connector when Claude asks.** It's the official one in claude.ai, and Claude uses it to look up the exact link for every track. If you'd rather not connect it, Claude falls back to web search, which misses some tracks.
 2. **Copy the link block** from Claude's reply.
 3. **In the Spotify desktop app,** create a new playlist, click inside its empty track area, and paste with ⌘V on a Mac or Ctrl+V on Windows. The tracks appear in play order.
-4. **Optional:** tap **Mix** in the playlist (Spotify Premium) to get beat-matched transitions and see each track's BPM and key. Send Claude screenshots of that list and it will re-order the set using the real data.
+4. **Smooth the transitions.**
+   - **If your playlist shows a Mix button,** tap it to get beat-matched transitions and see each track's BPM and key. Send Claude screenshots of that list and it will re-order the set using the real data.
+   - **If there's no Mix button,** turn on **Crossfade** (Spotify Premium) and set it to around 6–10 seconds. On desktop, go to profile picture → **Settings** → **Playback** → **Crossfade songs**. On mobile, go to **Settings** → **Playback** → **Crossfade**.
 
 For a quick, loose discovery playlist instead of an exact set, ask Claude to *generate* one. The Spotify connector creates it on your account, with Spotify choosing the tracks.
 
@@ -54,7 +56,8 @@ For a quick, loose discovery playlist instead of an exact set, ask Claude to *ge
 ## Limitations
 
 - **Pasting links into a playlist only works in the Spotify desktop app,** not on your phone.
-- **BPM and key** have to come from you, through Spotify Mix (Premium), rekordbox or Ableton.
+- **BPM and key** have to come from you, through Spotify Mix, rekordbox or Ableton.
+- **Spotify Mix and Automix** aren't available on every playlist or account. Crossfade works everywhere on Premium, but it doesn't beat-match.
 - **Track matching** works best with the Spotify connector connected. Web search misses some tracks, and Claude lists every miss.
 - **Generated discovery playlists** sometimes don't appear in the desktop or web app. You can copy one on your phone with ⋯ → **Add to other playlist** → **New playlist**.
 

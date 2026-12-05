@@ -12,3 +12,4 @@ First public release.
   - Delivers the set as a block of Spotify track links, in play order, to paste into an empty playlist in the Spotify desktop app. No developer app or API key needed.
   - Asks the user to connect the Spotify connector when it isn't connected, and falls back to web search for track links if they decline.
   - Can also generate a loose discovery playlist with the Spotify connector.
+  - Explains how to smooth transitions: use Spotify Mix where the playlist offers it, otherwise Crossfade.

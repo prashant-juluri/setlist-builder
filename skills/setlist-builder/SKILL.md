@@ -70,7 +70,10 @@ For sets over about 40 tracks, also send the link list as a `.txt` file.
 1. Open the Spotify **desktop app**. Pasting links into a playlist is a desktop feature.
 2. Create a new playlist, name it, and click inside its empty track area.
 3. Paste with ⌘V on a Mac or Ctrl+V on Windows. The tracks appear in play order.
-4. Then tap **Mix** in the playlist. This needs Spotify Premium and works on playlists the user owns. Mix adds beat-matched transitions and shows each track's **BPM and key**. If the user sends you screenshots of that list, go back to step 4 and re-order with real data.
+4. **Set up smooth transitions.** Spotify's beat-matched mixing features aren't available on every playlist or account, so word this conditionally:
+   - **If the playlist shows a Mix button,** tap it. Mix adds beat-matched transitions and shows each track's **BPM and key**. If the user sends you screenshots of that list, go back to step 4 and re-order with real data.
+   - **If there's no Mix button,** have the user turn on **Crossfade** instead (Spotify Premium). On desktop, it's under profile picture → **Settings** → **Playback** → **Crossfade songs**. On mobile, it's under **Settings** → **Playback** → **Crossfade**. A length of 6–10 seconds suits most DJ-style sets. Crossfade doesn't beat-match and doesn't show BPM or key, so the order stays provisional unless the user brings data from rekordbox or Ableton.
+   - Don't promise **Automix**. Spotify offers it only on select Spotify playlists, not on playlists the user makes.
 
 **Quick alternative for a discovery playlist:** if the user wants a loose discovery playlist rather than an exact set, call `generate_playlist` with a prompt like "Create a 90-minute <vibe> DJ set playlist called '<name>': open with …, build with …, peak with …, 1–2 tracks per artist". Spotify picks the tracks itself. Call `save_to_library` with the returned URI only when the user asks. These AI-generated playlists sometimes don't show up in the desktop or web app. If that happens, the user can copy one on their phone with ⋯ → **Add to other playlist** → **New playlist**.
 
