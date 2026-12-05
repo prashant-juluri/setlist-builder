@@ -1,7 +1,7 @@
 {
   "name": "setlist-builder",
   "displayName": "Setlist Builder",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Turn any playlist, track list or artist list into an ordered DJ set with an energy arc, artist variety and similar-artist discovery, delivered as Spotify links you paste into a playlist.",
   "author": {
     "name": "Prashant Juluri",
@@ -10,7 +10,15 @@
   "homepage": "https://github.com/prashant-juluri/setlist-builder",
   "repository": "https://github.com/prashant-juluri/setlist-builder",
   "license": "Apache-2.0",
-  "keywords": ["dj", "dj-set", "spotify", "playlist", "music", "setlist", "mixing"],
+  "keywords": [
+    "dj",
+    "dj-set",
+    "spotify",
+    "playlist",
+    "music",
+    "setlist",
+    "mixing"
+  ],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/prashant-juluri/setlist-builder#readme",
   "supportUrl": "https://github.com/prashant-juluri/setlist-builder/issues"
