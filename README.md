@@ -61,7 +61,7 @@ python build_spotify_playlist.py ../examples/rioleval_sunset_set.txt --name "Sun
 ### Set file format
 ```
 # --- Opening ---              comment / section header
-Frog Pond - Abakus             a specific track ("Title - Artist", split on the last " - ")
+Cirrus - Bonobo                a specific track ("Title - Artist", split on the last " - ")
 artist: Suduaya   # NEW        that artist's top tracks (--per-artist, default 2)
 ```
 

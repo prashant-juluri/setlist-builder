@@ -47,7 +47,7 @@ Ask about: length, vibe and setting (warm-up, sunset, peak-time, after-hours), e
 ## 4. Shape the set
 - **Energy arc:** Opening (ambient/downtempo) → Building → Main stretch (steady four-on-the-floor) → Peak → Closing. That's roughly 15/20/35/20/10% of the runtime. Adapt it to the brief: a warm-up never peaks hard, and after-hours stays deep.
 - **With data:** keep neighbours within ±1 on the Camelot wheel (same number, ±1, or A↔B) and within about ±6% BPM. Put `# JUMP: breakdown/echo-out` before any bigger jump.
-- **Artist variety:** at most about 3 tracks per artist, never two in a row. **Count aliases as one artist.** Check for them when one name dominates (e.g. Abakus, Aiiso and Cinnamon Chasers are all Russ Davies). List every cut track. If the cuts bring the runtime below the brief, say so and offer to fill the gap (step 5).
+- **Artist variety:** at most about 3 tracks per artist, never two in a row. **Count aliases as one artist.** When one or two names dominate the list, search whether several of the names are the same producer: aliases, side projects, or a duo containing one of the other artists. Count them together, and tell the user which names you grouped and the source that confirmed it. Don't group names on a guess. List every cut track. If the cuts bring the runtime below the brief, say so and offer to fill the gap (step 5).
 - **Long tracks** (8 min or more) go at the end of a section or at the peak.
 - **Theme threads** stay together in the main stretch. Folk or classical instruments over a four-on-the-floor beat blend best. Tracks with looser tempos work as short moments.
 
