@@ -1,0 +1,17 @@
+# Spotify credentials and tokens: never commit
+.env
+.cache
+.cache-*
+*.token
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS files (the plugin directory rejects these)
+.DS_Store
+Thumbs.db
+desktop.ini
+__MACOSX/

@@ -1,0 +1,31 @@
+# DJ Set Discovery: top tracks from each artist
+# Opening, psychill
+artist: Suduaya
+artist: Vibrasphere
+artist: Asura
+artist: Entheogenic
+artist: Sync24
+artist: Tripswitch
+artist: Hinkstep
+# Main stretch, organic house
+artist: Viken Arman
+artist: Rapossa
+artist: Unders
+artist: Elfenberg
+artist: Jacob Groening
+artist: Kalabrese
+# Indian electronic
+artist: Kahani
+artist: Fake Tattoos
+artist: Anyasa
+artist: Anish Sood
+artist: Rushha & Blizza
+# Peak
+artist: Avoure
+artist: HVOB
+artist: Eli & Fur
+artist: Elderbrook
+artist: Monkey Safari
+artist: Adam Ten
+artist: Kevin de Vries
+artist: Mind Against

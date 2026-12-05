@@ -1,0 +1,34 @@
+# Quantum Dub — 90 min set (v2)
+# BPM from Spotify search; no key data, so harmonic order is untested
+# Vibe from the input: organic / melodic house around 120-125 BPM with an Indian folktronica thread
+# Runtime (sum of tracks): ~92 min
+
+# --- Opening (~13 min): 100 BPM, spacious ---
+Preface - Original Mix - Sundial Aeon  # NEW 100 BPM 4:14
+Ground Luminosity - Ott's New Yoghurt Loom Mix - Entheogenic  # NEW 102 BPM 8:32
+
+# JUMP: breakdown/echo-out (102 -> 110)
+# --- Building (~29 min): 110 -> 120 ---
+Vernal Equinox - Original Mix - Sundial Aeon  # NEW 110 BPM 6:16
+Goldbach's Conjecture - Tripswitch  # NEW 115 BPM 6:35
+Feet in the Water - Sync24  # NEW 117 BPM 7:07
+Dreamland Dub - Hinkstep  # NEW 120 BPM 8:42
+
+# --- Main stretch (~23 min): 120-125, Indian thread ---
+Aurora - Radio Edit - Kenzani, Tech Panda  # 120 BPM 3:38
+Quantum Dub - Asher Acoustic  # 124 BPM 2:12
+Spectrum - Abakus  # 125 BPM 4:17
+Kamli - Tech Panda, Kenzani  # NEW 122 BPM 5:56
+ID - Abakus  # 125 BPM 3:14
+Dua - Tech Panda, Kenzani  # NEW 125 BPM 3:47
+
+# --- Peak (~20 min): 128-130 ---
+Autumnal Retreat - Suduaya  # NEW 128 BPM 4:39
+Silver - Robot Baby Mix - Tripswitch  # NEW 130 BPM 8:06
+Something Something - Sync24  # NEW 130 BPM 7:27
+
+# JUMP: breakdown/echo-out (130 -> 92)
+# --- Closing (~7 min) ---
+Astral Lullaby - Suduaya  # NEW 92 BPM 7:28
+
+# Cut: Ott, Kalya Scintilla (not available on Spotify search), Vibrasphere (only as a remixer), Astronaut Ape (180-200 BPM, too fast)
