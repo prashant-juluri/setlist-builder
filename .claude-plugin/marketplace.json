@@ -1,6 +1,6 @@
 {
   "name": "setlist-builder",
-  "description": "Setlist Builder: turn any playlist or artist list into an ordered DJ set and build it on Spotify.",
+  "description": "Setlist Builder: turn any playlist or artist list into an ordered DJ set, delivered as Spotify links to paste into a playlist.",
   "owner": {
     "name": "Prashant Juluri",
     "url": "https://github.com/prashant-juluri"
@@ -9,7 +9,7 @@
     {
       "name": "setlist-builder",
       "source": "./",
-      "description": "Turn any playlist, track list or artist list into an ordered DJ set and build it on Spotify."
+      "description": "Turn any playlist, track list or artist list into an ordered DJ set, ready to paste into Spotify."
     }
   ]
 }
